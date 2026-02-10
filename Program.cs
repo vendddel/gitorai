@@ -146,13 +146,39 @@
             //11.
             foreach (Diszno item in disznok)
             {
-                if (item.weight > (fiuossz/fiuk))
+                if (item.weight > (asd/evesatlag))
                 {
                     Console.WriteLine(item);
                 }
             }
             Console.WriteLine("--------------------------------------");
 
+            //12
+            Console.WriteLine($"{fiuk} kan van");
+            Console.WriteLine($"{lanyok} koca van");
+
+            //13
+
+
+            double lanyasulytlag = 0;
+            foreach (Diszno item in disznok)
+            {
+                if (item.gender != "kan")
+                {
+                    lanyasulytlag += item.weight;
+                }
+            }
+
+
+
+            if ((fiuossz / fiuk) > (lanyasulytlag / lanyok))
+            {
+                Console.WriteLine("a fiuk atlag sulya a nagyobb");
+            }
+            else
+            {
+                Console.WriteLine("a lanyoke a nagyobb");
+            }
 
         }
     }
