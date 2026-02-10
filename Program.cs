@@ -159,7 +159,6 @@
 
             //13
 
-
             double lanyasulytlag = 0;
             foreach (Diszno item in disznok)
             {
@@ -169,8 +168,6 @@
                 }
             }
 
-
-
             if ((fiuossz / fiuk) > (lanyasulytlag / lanyok))
             {
                 Console.WriteLine("a fiuk atlag sulya a nagyobb");
@@ -179,6 +176,10 @@
             {
                 Console.WriteLine("a lanyoke a nagyobb");
             }
+
+            //14-es
+
+
 
         }
     }
